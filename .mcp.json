@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "lakehouse": {"command": "python3", "args": ["-m", "lakehouse.server"], "env": {"DATA_ROOT": "data"}}
+  }
+}
